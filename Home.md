@@ -12,3 +12,5 @@
 - [ГДД 4](https://github.com/Vtorye/Proximity_Archipelago/wiki/GDD-4)
 - [Tutorial](
 https://github.com/Vtorye/Proximity_Archipelago/wiki/Tutorial-M4-%E2%80%90-%D0%BF%D1%80%D0%BE%D0%BB%D0%BE%D0%B3)
+- [Сюжет](
+https://github.com/Vtorye/Proximity_Archipelago/wiki/%D0%A1%D1%8E%D0%B6%D0%B5%D1%82-%E2%80%90-%D0%BC%D0%B2%D0%BF4)
