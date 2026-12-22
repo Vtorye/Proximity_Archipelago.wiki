@@ -10,3 +10,5 @@
 **НЫНЕШНИЙ ДИЗДОК**
 - [Изменения МВП 4](https://github.com/Vtorye/Proximity_Archipelago/wiki/MVP-4-%E2%80%90-CHANGELOG)
 - [ГДД 4](https://github.com/Vtorye/Proximity_Archipelago/wiki/GDD-4)
+- [Tutorial](
+https://github.com/Vtorye/Proximity_Archipelago/wiki/Tutorial-M4-%E2%80%90-%D0%BF%D1%80%D0%BE%D0%BB%D0%BE%D0%B3)
